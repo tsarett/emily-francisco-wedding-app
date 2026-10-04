@@ -1,0 +1,90 @@
+[
+  {
+    "name": "LaFave Luxury Rentals",
+    "category": "Lodging",
+    "lat": 37.1949,
+    "lng": -112.9984,
+    "address": "1214 Zion Park Blvd, Springdale, UT",
+    "note": "Wedding weekend lodging / meeting point. About 1 mile from Zion's main entrance."
+  },
+  {
+    "name": "Zion Canyon Visitor Center",
+    "category": "Zion",
+    "lat": 37.20019,
+    "lng": -112.987139,
+    "address": "1 Zion Park Blvd, Springdale, UT",
+    "note": "Main Zion Canyon shuttle hub and visitor information."
+  },
+  {
+    "name": "Kolob Canyons Visitor Center",
+    "category": "Scenic",
+    "lat": 37.453462,
+    "lng": -113.22564,
+    "address": "Kolob Canyons Road / I-15 Exit 40",
+    "note": "Start for Kolob Canyons scenic drive and nearby hikes."
+  },
+  {
+    "name": "Kanarra Falls Parking",
+    "category": "Hike",
+    "lat": 37.5365,
+    "lng": -113.1837,
+    "address": "385 E 100 N, Kanarraville, UT",
+    "note": "Permit-required waterfall/slot canyon hike. Use official ticketing before going."
+  },
+  {
+    "name": "Snow Canyon State Park",
+    "category": "Hike",
+    "lat": 37.2039,
+    "lng": -113.6427,
+    "address": "Snow Canyon State Park, Ivins, UT",
+    "note": "Friday non-golf red-rock hiking / scenic option."
+  },
+  {
+    "name": "Zion South Entrance",
+    "category": "Zion",
+    "lat": 37.2,
+    "lng": -112.9866,
+    "address": "Zion National Park South Entrance",
+    "note": "Gateway from Springdale into Zion National Park."
+  },
+  {
+    "name": "Entrada at Snow Canyon Country Club",
+    "category": "Wedding",
+    "lat": 37.1646,
+    "lng": -113.6254,
+    "address": "2537 West Entrada Trail, St. George, UT 84770",
+    "note": "Confirmed wedding ceremony and reception venue."
+  },
+  {
+    "name": "Entrada at Snow Canyon Country Club",
+    "category": "Golf",
+    "lat": 37.1646,
+    "lng": -113.6254,
+    "address": "2537 West Entrada Trail, St. George, UT 84770",
+    "note": "Private wedding-venue course. Group access / tee times must be confirmed."
+  },
+  {
+    "name": "Black Desert Resort Golf Club",
+    "category": "Golf",
+    "lat": 37.1859,
+    "lng": -113.6269,
+    "address": "1500 E Black Desert Dr, Ivins, UT 84738",
+    "note": "Premium resort/public golf option. Advance tee times recommended."
+  },
+  {
+    "name": "Sand Hollow Resort \u2014 Championship Course",
+    "category": "Golf",
+    "lat": 37.1159,
+    "lng": -113.3937,
+    "address": "5662 W Clubhouse Dr, Hurricane, UT 84737",
+    "note": "Public destination course with group golf and stay-and-play options."
+  },
+  {
+    "name": "The Ledges Golf Club",
+    "category": "Golf",
+    "lat": 37.2007,
+    "lng": -113.6168,
+    "address": "1585 Ledges Parkway, St. George, UT 84770",
+    "note": "Public golf course near Snow Canyon with vacation rentals and group-friendly lodging nearby."
+  }
+]

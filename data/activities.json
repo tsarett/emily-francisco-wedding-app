@@ -1,0 +1,1386 @@
+[
+  {
+    "Day": "Friday April 30",
+    "Category": "Relax / Food",
+    "Activity": "Check-in + pool / spa / dinner",
+    "Track": "Relax / Food",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "Maybe",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Friday April 30",
+    "Category": "Snow Canyon",
+    "Activity": "Jenny’s Canyon — Snow Canyon",
+    "Track": "Snow Canyon",
+    "Effort": "Easy",
+    "Approx Time": "30–60 min",
+    "Needs Pre-Book?": "No",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Friday April 30",
+    "Category": "Snow Canyon",
+    "Activity": "Petrified Dunes — Snow Canyon",
+    "Track": "Snow Canyon",
+    "Effort": "Moderate",
+    "Approx Time": "1–2 hrs",
+    "Needs Pre-Book?": "No",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Friday April 30",
+    "Category": "Zion",
+    "Activity": "Riverside Walk — Zion",
+    "Track": "Zion",
+    "Effort": "Easy",
+    "Approx Time": "1.5 hrs",
+    "Needs Pre-Book?": "No",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Friday April 30",
+    "Category": "Zion",
+    "Activity": "Scout Lookout via West Rim",
+    "Track": "Zion",
+    "Effort": "Strenuous",
+    "Approx Time": "3–5 hrs",
+    "Needs Pre-Book?": "No",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Friday April 30",
+    "Category": "Zion",
+    "Activity": "The Narrows — conditions permitting",
+    "Track": "Zion",
+    "Effort": "Strenuous / water",
+    "Approx Time": "2–8 hrs",
+    "Needs Pre-Book?": "Maybe",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Friday April 30",
+    "Category": "eBike",
+    "Activity": "eBike Zion Canyon",
+    "Track": "eBike",
+    "Effort": "Easy / Moderate",
+    "Approx Time": "3–5 hrs",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Friday April 30",
+    "Category": "Jeep / Humvee",
+    "Activity": "Zion Backcountry Jeep Tour",
+    "Track": "Jeep / Humvee",
+    "Effort": "Easy",
+    "Approx Time": "Half day",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Friday April 30",
+    "Category": "Jeep / Humvee",
+    "Activity": "Sand Mountain Humvee Adventure",
+    "Track": "Jeep / Humvee",
+    "Effort": "Adventure",
+    "Approx Time": "Half day / sunset",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Friday April 30",
+    "Category": "Water / Relax",
+    "Activity": "Zion Canyon Hot Springs",
+    "Track": "Water / Relax",
+    "Effort": "Relaxed",
+    "Approx Time": "2–4 hrs",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Friday April 30",
+    "Category": "Golf",
+    "Activity": "Entrada at Snow Canyon Country Club — wedding venue course (private / access to be arranged)",
+    "Track": "Golf",
+    "Effort": "Golf",
+    "Approx Time": "4–5 hrs",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Private / arrange access. Featured Greater St. George golf option."
+  },
+  {
+    "Day": "Friday April 30",
+    "Category": "Golf",
+    "Activity": "Black Desert Resort Golf Club — Ivins",
+    "Track": "Golf",
+    "Effort": "Golf",
+    "Approx Time": "4–5 hrs",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Resort / tee time. Featured Greater St. George golf option."
+  },
+  {
+    "Day": "Friday April 30",
+    "Category": "Golf",
+    "Activity": "Sand Hollow Resort — Championship Course",
+    "Track": "Golf",
+    "Effort": "Golf",
+    "Approx Time": "4–5 hrs",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Resort / tee time. Featured Greater St. George golf option."
+  },
+  {
+    "Day": "Friday April 30",
+    "Category": "Golf",
+    "Activity": "The Ledges Golf Club — St. George / Snow Canyon",
+    "Track": "Golf",
+    "Effort": "Golf",
+    "Approx Time": "4–5 hrs",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Public / tee time. Featured Greater St. George golf option."
+  },
+  {
+    "Day": "Friday April 30",
+    "Category": "Food / Shopping",
+    "Activity": "Springdale food, shops & galleries",
+    "Track": "Food / Shopping",
+    "Effort": "Relaxed",
+    "Approx Time": "1–3 hrs",
+    "Needs Pre-Book?": "No",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Friday April 30",
+    "Category": "Relax / Food",
+    "Activity": "Pool / spa / free time",
+    "Track": "Relax / Food",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "No",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Saturday May 1",
+    "Category": "Snow Canyon",
+    "Activity": "Jenny’s Canyon — Snow Canyon",
+    "Track": "Snow Canyon",
+    "Effort": "Easy",
+    "Approx Time": "30–60 min",
+    "Needs Pre-Book?": "No",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Saturday May 1",
+    "Category": "Snow Canyon",
+    "Activity": "Petrified Dunes — Snow Canyon",
+    "Track": "Snow Canyon",
+    "Effort": "Moderate",
+    "Approx Time": "1–2 hrs",
+    "Needs Pre-Book?": "No",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Saturday May 1",
+    "Category": "Zion",
+    "Activity": "Riverside Walk — Zion",
+    "Track": "Zion",
+    "Effort": "Easy",
+    "Approx Time": "1.5 hrs",
+    "Needs Pre-Book?": "No",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Saturday May 1",
+    "Category": "Zion",
+    "Activity": "Scout Lookout via West Rim",
+    "Track": "Zion",
+    "Effort": "Strenuous",
+    "Approx Time": "3–5 hrs",
+    "Needs Pre-Book?": "No",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Saturday May 1",
+    "Category": "Zion",
+    "Activity": "The Narrows — conditions permitting",
+    "Track": "Zion",
+    "Effort": "Strenuous / water",
+    "Approx Time": "2–8 hrs",
+    "Needs Pre-Book?": "Maybe",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Saturday May 1",
+    "Category": "eBike",
+    "Activity": "eBike Zion Canyon",
+    "Track": "eBike",
+    "Effort": "Easy / Moderate",
+    "Approx Time": "3–5 hrs",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Saturday May 1",
+    "Category": "Jeep / Humvee",
+    "Activity": "Zion Backcountry Jeep Tour",
+    "Track": "Jeep / Humvee",
+    "Effort": "Easy",
+    "Approx Time": "Half day",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Saturday May 1",
+    "Category": "Jeep / Humvee",
+    "Activity": "Sand Mountain Humvee Adventure",
+    "Track": "Jeep / Humvee",
+    "Effort": "Adventure",
+    "Approx Time": "Half day / sunset",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Saturday May 1",
+    "Category": "Water / Relax",
+    "Activity": "Zion Canyon Hot Springs",
+    "Track": "Water / Relax",
+    "Effort": "Relaxed",
+    "Approx Time": "2–4 hrs",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Saturday May 1",
+    "Category": "Golf",
+    "Activity": "Entrada at Snow Canyon Country Club — wedding venue course (private / access to be arranged)",
+    "Track": "Golf",
+    "Effort": "Golf",
+    "Approx Time": "4–5 hrs",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Private / arrange access. Featured Greater St. George golf option."
+  },
+  {
+    "Day": "Saturday May 1",
+    "Category": "Golf",
+    "Activity": "Black Desert Resort Golf Club — Ivins",
+    "Track": "Golf",
+    "Effort": "Golf",
+    "Approx Time": "4–5 hrs",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Resort / tee time. Featured Greater St. George golf option."
+  },
+  {
+    "Day": "Saturday May 1",
+    "Category": "Golf",
+    "Activity": "Sand Hollow Resort — Championship Course",
+    "Track": "Golf",
+    "Effort": "Golf",
+    "Approx Time": "4–5 hrs",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Resort / tee time. Featured Greater St. George golf option."
+  },
+  {
+    "Day": "Saturday May 1",
+    "Category": "Golf",
+    "Activity": "The Ledges Golf Club — St. George / Snow Canyon",
+    "Track": "Golf",
+    "Effort": "Golf",
+    "Approx Time": "4–5 hrs",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Public / tee time. Featured Greater St. George golf option."
+  },
+  {
+    "Day": "Saturday May 1",
+    "Category": "Food / Shopping",
+    "Activity": "Springdale food, shops & galleries",
+    "Track": "Food / Shopping",
+    "Effort": "Relaxed",
+    "Approx Time": "1–3 hrs",
+    "Needs Pre-Book?": "No",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Saturday May 1",
+    "Category": "Relax / Food",
+    "Activity": "Pool / spa / free time",
+    "Track": "Relax / Food",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "No",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Sunday May 2",
+    "Category": "Snow Canyon",
+    "Activity": "Jenny’s Canyon — Snow Canyon",
+    "Track": "Snow Canyon",
+    "Effort": "Easy",
+    "Approx Time": "30–60 min",
+    "Needs Pre-Book?": "No",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Sunday May 2",
+    "Category": "Snow Canyon",
+    "Activity": "Petrified Dunes — Snow Canyon",
+    "Track": "Snow Canyon",
+    "Effort": "Moderate",
+    "Approx Time": "1–2 hrs",
+    "Needs Pre-Book?": "No",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Sunday May 2",
+    "Category": "Zion",
+    "Activity": "Riverside Walk — Zion",
+    "Track": "Zion",
+    "Effort": "Easy",
+    "Approx Time": "1.5 hrs",
+    "Needs Pre-Book?": "No",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Sunday May 2",
+    "Category": "Zion",
+    "Activity": "Scout Lookout via West Rim",
+    "Track": "Zion",
+    "Effort": "Strenuous",
+    "Approx Time": "3–5 hrs",
+    "Needs Pre-Book?": "No",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Sunday May 2",
+    "Category": "Zion",
+    "Activity": "The Narrows — conditions permitting",
+    "Track": "Zion",
+    "Effort": "Strenuous / water",
+    "Approx Time": "2–8 hrs",
+    "Needs Pre-Book?": "Maybe",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Sunday May 2",
+    "Category": "eBike",
+    "Activity": "eBike Zion Canyon",
+    "Track": "eBike",
+    "Effort": "Easy / Moderate",
+    "Approx Time": "3–5 hrs",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Sunday May 2",
+    "Category": "Jeep / Humvee",
+    "Activity": "Zion Backcountry Jeep Tour",
+    "Track": "Jeep / Humvee",
+    "Effort": "Easy",
+    "Approx Time": "Half day",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Sunday May 2",
+    "Category": "Jeep / Humvee",
+    "Activity": "Sand Mountain Humvee Adventure",
+    "Track": "Jeep / Humvee",
+    "Effort": "Adventure",
+    "Approx Time": "Half day / sunset",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Sunday May 2",
+    "Category": "Water / Relax",
+    "Activity": "Zion Canyon Hot Springs",
+    "Track": "Water / Relax",
+    "Effort": "Relaxed",
+    "Approx Time": "2–4 hrs",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Sunday May 2",
+    "Category": "Golf",
+    "Activity": "Entrada at Snow Canyon Country Club — wedding venue course (private / access to be arranged)",
+    "Track": "Golf",
+    "Effort": "Golf",
+    "Approx Time": "4–5 hrs",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Private / arrange access. Featured Greater St. George golf option."
+  },
+  {
+    "Day": "Sunday May 2",
+    "Category": "Golf",
+    "Activity": "Black Desert Resort Golf Club — Ivins",
+    "Track": "Golf",
+    "Effort": "Golf",
+    "Approx Time": "4–5 hrs",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Resort / tee time. Featured Greater St. George golf option."
+  },
+  {
+    "Day": "Sunday May 2",
+    "Category": "Golf",
+    "Activity": "Sand Hollow Resort — Championship Course",
+    "Track": "Golf",
+    "Effort": "Golf",
+    "Approx Time": "4–5 hrs",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Resort / tee time. Featured Greater St. George golf option."
+  },
+  {
+    "Day": "Sunday May 2",
+    "Category": "Golf",
+    "Activity": "The Ledges Golf Club — St. George / Snow Canyon",
+    "Track": "Golf",
+    "Effort": "Golf",
+    "Approx Time": "4–5 hrs",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Public / tee time. Featured Greater St. George golf option."
+  },
+  {
+    "Day": "Sunday May 2",
+    "Category": "Food / Shopping",
+    "Activity": "Springdale food, shops & galleries",
+    "Track": "Food / Shopping",
+    "Effort": "Relaxed",
+    "Approx Time": "1–3 hrs",
+    "Needs Pre-Book?": "No",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Sunday May 2",
+    "Category": "Relax / Food",
+    "Activity": "Pool / spa / free time",
+    "Track": "Relax / Food",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "No",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Monday May 3",
+    "Category": "Snow Canyon",
+    "Activity": "Jenny’s Canyon — Snow Canyon",
+    "Track": "Snow Canyon",
+    "Effort": "Easy",
+    "Approx Time": "30–60 min",
+    "Needs Pre-Book?": "No",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Monday May 3",
+    "Category": "Snow Canyon",
+    "Activity": "Petrified Dunes — Snow Canyon",
+    "Track": "Snow Canyon",
+    "Effort": "Moderate",
+    "Approx Time": "1–2 hrs",
+    "Needs Pre-Book?": "No",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Monday May 3",
+    "Category": "Zion",
+    "Activity": "Riverside Walk — Zion",
+    "Track": "Zion",
+    "Effort": "Easy",
+    "Approx Time": "1.5 hrs",
+    "Needs Pre-Book?": "No",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Monday May 3",
+    "Category": "Zion",
+    "Activity": "Scout Lookout via West Rim",
+    "Track": "Zion",
+    "Effort": "Strenuous",
+    "Approx Time": "3–5 hrs",
+    "Needs Pre-Book?": "No",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Monday May 3",
+    "Category": "Zion",
+    "Activity": "The Narrows — conditions permitting",
+    "Track": "Zion",
+    "Effort": "Strenuous / water",
+    "Approx Time": "2–8 hrs",
+    "Needs Pre-Book?": "Maybe",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Monday May 3",
+    "Category": "eBike",
+    "Activity": "eBike Zion Canyon",
+    "Track": "eBike",
+    "Effort": "Easy / Moderate",
+    "Approx Time": "3–5 hrs",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Monday May 3",
+    "Category": "Jeep / Humvee",
+    "Activity": "Zion Backcountry Jeep Tour",
+    "Track": "Jeep / Humvee",
+    "Effort": "Easy",
+    "Approx Time": "Half day",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Monday May 3",
+    "Category": "Jeep / Humvee",
+    "Activity": "Sand Mountain Humvee Adventure",
+    "Track": "Jeep / Humvee",
+    "Effort": "Adventure",
+    "Approx Time": "Half day / sunset",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Monday May 3",
+    "Category": "Water / Relax",
+    "Activity": "Zion Canyon Hot Springs",
+    "Track": "Water / Relax",
+    "Effort": "Relaxed",
+    "Approx Time": "2–4 hrs",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Monday May 3",
+    "Category": "Golf",
+    "Activity": "Entrada at Snow Canyon Country Club — wedding venue course (private / access to be arranged)",
+    "Track": "Golf",
+    "Effort": "Golf",
+    "Approx Time": "4–5 hrs",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Private / arrange access. Featured Greater St. George golf option."
+  },
+  {
+    "Day": "Monday May 3",
+    "Category": "Golf",
+    "Activity": "Black Desert Resort Golf Club — Ivins",
+    "Track": "Golf",
+    "Effort": "Golf",
+    "Approx Time": "4–5 hrs",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Resort / tee time. Featured Greater St. George golf option."
+  },
+  {
+    "Day": "Monday May 3",
+    "Category": "Golf",
+    "Activity": "Sand Hollow Resort — Championship Course",
+    "Track": "Golf",
+    "Effort": "Golf",
+    "Approx Time": "4–5 hrs",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Resort / tee time. Featured Greater St. George golf option."
+  },
+  {
+    "Day": "Monday May 3",
+    "Category": "Golf",
+    "Activity": "The Ledges Golf Club — St. George / Snow Canyon",
+    "Track": "Golf",
+    "Effort": "Golf",
+    "Approx Time": "4–5 hrs",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Public / tee time. Featured Greater St. George golf option."
+  },
+  {
+    "Day": "Monday May 3",
+    "Category": "Food / Shopping",
+    "Activity": "Springdale food, shops & galleries",
+    "Track": "Food / Shopping",
+    "Effort": "Relaxed",
+    "Approx Time": "1–3 hrs",
+    "Needs Pre-Book?": "No",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Monday May 3",
+    "Category": "Relax / Food",
+    "Activity": "Pool / spa / free time",
+    "Track": "Relax / Food",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "No",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Tuesday May 4",
+    "Category": "Snow Canyon",
+    "Activity": "Jenny’s Canyon — Snow Canyon",
+    "Track": "Snow Canyon",
+    "Effort": "Easy",
+    "Approx Time": "30–60 min",
+    "Needs Pre-Book?": "No",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Tuesday May 4",
+    "Category": "Snow Canyon",
+    "Activity": "Petrified Dunes — Snow Canyon",
+    "Track": "Snow Canyon",
+    "Effort": "Moderate",
+    "Approx Time": "1–2 hrs",
+    "Needs Pre-Book?": "No",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Tuesday May 4",
+    "Category": "Zion",
+    "Activity": "Riverside Walk — Zion",
+    "Track": "Zion",
+    "Effort": "Easy",
+    "Approx Time": "1.5 hrs",
+    "Needs Pre-Book?": "No",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Tuesday May 4",
+    "Category": "Zion",
+    "Activity": "Scout Lookout via West Rim",
+    "Track": "Zion",
+    "Effort": "Strenuous",
+    "Approx Time": "3–5 hrs",
+    "Needs Pre-Book?": "No",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Tuesday May 4",
+    "Category": "Zion",
+    "Activity": "The Narrows — conditions permitting",
+    "Track": "Zion",
+    "Effort": "Strenuous / water",
+    "Approx Time": "2–8 hrs",
+    "Needs Pre-Book?": "Maybe",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Tuesday May 4",
+    "Category": "eBike",
+    "Activity": "eBike Zion Canyon",
+    "Track": "eBike",
+    "Effort": "Easy / Moderate",
+    "Approx Time": "3–5 hrs",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Tuesday May 4",
+    "Category": "Jeep / Humvee",
+    "Activity": "Zion Backcountry Jeep Tour",
+    "Track": "Jeep / Humvee",
+    "Effort": "Easy",
+    "Approx Time": "Half day",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Tuesday May 4",
+    "Category": "Jeep / Humvee",
+    "Activity": "Sand Mountain Humvee Adventure",
+    "Track": "Jeep / Humvee",
+    "Effort": "Adventure",
+    "Approx Time": "Half day / sunset",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Tuesday May 4",
+    "Category": "Water / Relax",
+    "Activity": "Zion Canyon Hot Springs",
+    "Track": "Water / Relax",
+    "Effort": "Relaxed",
+    "Approx Time": "2–4 hrs",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Tuesday May 4",
+    "Category": "Golf",
+    "Activity": "Entrada at Snow Canyon Country Club — wedding venue course (private / access to be arranged)",
+    "Track": "Golf",
+    "Effort": "Golf",
+    "Approx Time": "4–5 hrs",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Private / arrange access. Featured Greater St. George golf option."
+  },
+  {
+    "Day": "Tuesday May 4",
+    "Category": "Golf",
+    "Activity": "Black Desert Resort Golf Club — Ivins",
+    "Track": "Golf",
+    "Effort": "Golf",
+    "Approx Time": "4–5 hrs",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Resort / tee time. Featured Greater St. George golf option."
+  },
+  {
+    "Day": "Tuesday May 4",
+    "Category": "Golf",
+    "Activity": "Sand Hollow Resort — Championship Course",
+    "Track": "Golf",
+    "Effort": "Golf",
+    "Approx Time": "4–5 hrs",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Resort / tee time. Featured Greater St. George golf option."
+  },
+  {
+    "Day": "Tuesday May 4",
+    "Category": "Golf",
+    "Activity": "The Ledges Golf Club — St. George / Snow Canyon",
+    "Track": "Golf",
+    "Effort": "Golf",
+    "Approx Time": "4–5 hrs",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Public / tee time. Featured Greater St. George golf option."
+  },
+  {
+    "Day": "Tuesday May 4",
+    "Category": "Food / Shopping",
+    "Activity": "Springdale food, shops & galleries",
+    "Track": "Food / Shopping",
+    "Effort": "Relaxed",
+    "Approx Time": "1–3 hrs",
+    "Needs Pre-Book?": "No",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Tuesday May 4",
+    "Category": "Relax / Food",
+    "Activity": "Pool / spa / free time",
+    "Track": "Relax / Food",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "No",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Wednesday May 5",
+    "Category": "Wedding Week Event",
+    "Activity": "Welcome Party — details coming soon",
+    "Track": "Wedding Week Event",
+    "Effort": "Easy",
+    "Approx Time": "TBD",
+    "Needs Pre-Book?": "TBD",
+    "Notes / Source Basis": "Surrounding event; not the formal wedding RSVP."
+  },
+  {
+    "Day": "Wednesday May 5",
+    "Category": "Bridal Festivities",
+    "Activity": "Bridal / wedding-party festivities — details coming soon",
+    "Track": "Bridal Festivities",
+    "Effort": "Easy",
+    "Approx Time": "TBD",
+    "Needs Pre-Book?": "TBD",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Wednesday May 5",
+    "Category": "Relax / Food",
+    "Activity": "Free time / dinner on your own",
+    "Track": "Relax / Food",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "Maybe",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Thursday May 6",
+    "Category": "Wedding Day",
+    "Activity": "Wedding Ceremony + Reception at Entrada",
+    "Track": "Wedding Day",
+    "Effort": "Easy",
+    "Approx Time": "Afternoon / Evening",
+    "Needs Pre-Book?": "Invitation",
+    "Notes / Source Basis": "Main wedding day; formal wedding RSVP is managed separately."
+  },
+  {
+    "Day": "Thursday May 6",
+    "Category": "Wedding Day",
+    "Activity": "Wedding-day free morning / relax",
+    "Track": "Wedding Day",
+    "Effort": "Easy",
+    "Approx Time": "Morning",
+    "Needs Pre-Book?": "No",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Friday May 7",
+    "Category": "Golf",
+    "Activity": "Entrada at Snow Canyon Country Club — wedding venue course (private / access to be arranged)",
+    "Track": "Golf",
+    "Effort": "Golf",
+    "Approx Time": "4–5 hrs",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Private / arrange access. Featured Greater St. George golf option."
+  },
+  {
+    "Day": "Friday May 7",
+    "Category": "Golf",
+    "Activity": "Black Desert Resort Golf Club — Ivins",
+    "Track": "Golf",
+    "Effort": "Golf",
+    "Approx Time": "4–5 hrs",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Resort / tee time. Featured Greater St. George golf option."
+  },
+  {
+    "Day": "Friday May 7",
+    "Category": "Golf",
+    "Activity": "Sand Hollow Resort — Championship Course",
+    "Track": "Golf",
+    "Effort": "Golf",
+    "Approx Time": "4–5 hrs",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Resort / tee time. Featured Greater St. George golf option."
+  },
+  {
+    "Day": "Friday May 7",
+    "Category": "Golf",
+    "Activity": "The Ledges Golf Club — St. George / Snow Canyon",
+    "Track": "Golf",
+    "Effort": "Golf",
+    "Approx Time": "4–5 hrs",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Public / tee time. Featured Greater St. George golf option."
+  },
+  {
+    "Day": "Friday May 7",
+    "Category": "Snow Canyon",
+    "Activity": "Snow Canyon Adventure Hike",
+    "Track": "Snow Canyon",
+    "Effort": "Moderate",
+    "Approx Time": "3–5 hrs",
+    "Needs Pre-Book?": "Maybe",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Friday May 7",
+    "Category": "Snow Canyon",
+    "Activity": "Snow Canyon Explorer Walk",
+    "Track": "Snow Canyon",
+    "Effort": "Easy / Moderate",
+    "Approx Time": "2–3 hrs",
+    "Needs Pre-Book?": "Maybe",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Friday May 7",
+    "Category": "Relax / Food",
+    "Activity": "Pool / spa / town time",
+    "Track": "Relax / Food",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "No",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Friday May 7",
+    "Category": "Food / Shopping",
+    "Activity": "Springdale shops + galleries",
+    "Track": "Food / Shopping",
+    "Effort": "Easy",
+    "Approx Time": "1–3 hrs",
+    "Needs Pre-Book?": "No",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Friday May 7",
+    "Category": "Jeep / Humvee",
+    "Activity": "Sand Mountain Humvee Adventure",
+    "Track": "Jeep / Humvee",
+    "Effort": "Adventure",
+    "Approx Time": "Half day / sunset",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Friday May 7",
+    "Category": "Water / Relax",
+    "Activity": "Zion Canyon Hot Springs",
+    "Track": "Water / Relax",
+    "Effort": "Relaxed",
+    "Approx Time": "2–4 hrs",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Saturday May 8",
+    "Category": "Zion",
+    "Activity": "Scout Lookout / West Rim",
+    "Track": "Zion",
+    "Effort": "Strenuous",
+    "Approx Time": "4–7 hrs",
+    "Needs Pre-Book?": "Maybe",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Saturday May 8",
+    "Category": "Zion",
+    "Activity": "Upper Emerald Pool via Kayenta",
+    "Track": "Zion",
+    "Effort": "Moderate",
+    "Approx Time": "1.5–2 hrs",
+    "Needs Pre-Book?": "No",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Saturday May 8",
+    "Category": "Zion",
+    "Activity": "Zion shuttle highlights + Riverside Walk",
+    "Track": "Zion",
+    "Effort": "Easy",
+    "Approx Time": "3–5 hrs",
+    "Needs Pre-Book?": "No",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Saturday May 8",
+    "Category": "Zion",
+    "Activity": "The Narrows — conditions permitting",
+    "Track": "Zion",
+    "Effort": "Moderate / water",
+    "Approx Time": "2–8 hrs",
+    "Needs Pre-Book?": "Maybe",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Saturday May 8",
+    "Category": "eBike",
+    "Activity": "eBike Zion Canyon",
+    "Track": "eBike",
+    "Effort": "Easy / Moderate",
+    "Approx Time": "3–5 hrs",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Saturday May 8",
+    "Category": "Jeep / Humvee",
+    "Activity": "Zion Backcountry Jeep Tour",
+    "Track": "Jeep / Humvee",
+    "Effort": "Easy",
+    "Approx Time": "Half day",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Sunday May 9",
+    "Category": "Zion",
+    "Activity": "Kolob Canyons Scenic Drive + short hike",
+    "Track": "Zion",
+    "Effort": "Easy / Moderate",
+    "Approx Time": "3–5 hrs",
+    "Needs Pre-Book?": "No",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Sunday May 9",
+    "Category": "Zion",
+    "Activity": "Upper East Canyon + Canyon Overlook / Many Pools",
+    "Track": "Zion",
+    "Effort": "Moderate",
+    "Approx Time": "3–5 hrs",
+    "Needs Pre-Book?": "No",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Sunday May 9",
+    "Category": "Zion",
+    "Activity": "Kanarraville Falls",
+    "Track": "Zion",
+    "Effort": "Moderate",
+    "Approx Time": "4–6 hrs",
+    "Needs Pre-Book?": "Permit",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Sunday May 9",
+    "Category": "Relax / Food",
+    "Activity": "Brunch + pool + recover",
+    "Track": "Relax / Food",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Sunday May 9",
+    "Category": "Departure",
+    "Activity": "Depart Greater Zion",
+    "Track": "Departure",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Monday May 10",
+    "Category": "Departure",
+    "Activity": "Optional brunch + departures",
+    "Track": "Departure",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "Maybe",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Monday May 10",
+    "Category": "Relax / Food",
+    "Activity": "One last St. George / Springdale morning",
+    "Track": "Relax / Food",
+    "Effort": "Easy",
+    "Approx Time": "2–4 hrs",
+    "Needs Pre-Book?": "No",
+    "Notes / Source Basis": "Wedding week interest option."
+  },
+  {
+    "Day": "Friday April 30",
+    "Category": "Vegas / Travel",
+    "Activity": "Las Vegas stay + entertainment day",
+    "Track": "Vegas / Travel",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Stay in Las Vegas before heading to Utah"
+  },
+  {
+    "Day": "Friday April 30",
+    "Category": "Vegas / Travel",
+    "Activity": "Las Vegas (LAS) → St. George",
+    "Track": "Vegas / Travel",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Drive/shuttle from Las Vegas to St. George"
+  },
+  {
+    "Day": "Friday April 30",
+    "Category": "Vegas / Travel",
+    "Activity": "Las Vegas (LAS) → Hurricane / Washington",
+    "Track": "Vegas / Travel",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Drive/shuttle from Las Vegas to Hurricane or Washington"
+  },
+  {
+    "Day": "Friday April 30",
+    "Category": "Vegas / Travel",
+    "Activity": "Las Vegas (LAS) → Springdale / Zion",
+    "Track": "Vegas / Travel",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Drive/shuttle from Las Vegas to Springdale / Zion"
+  },
+  {
+    "Day": "Friday April 30",
+    "Category": "Vegas / Travel",
+    "Activity": "Fly into St. George (SGU) → St. George / Entrada",
+    "Track": "Vegas / Travel",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Local arrival and hotel/rental check-in"
+  },
+  {
+    "Day": "Saturday May 1",
+    "Category": "Vegas / Travel",
+    "Activity": "Las Vegas stay + entertainment day",
+    "Track": "Vegas / Travel",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Stay in Las Vegas before heading to Utah"
+  },
+  {
+    "Day": "Saturday May 1",
+    "Category": "Vegas / Travel",
+    "Activity": "Las Vegas (LAS) → St. George",
+    "Track": "Vegas / Travel",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Drive/shuttle from Las Vegas to St. George"
+  },
+  {
+    "Day": "Saturday May 1",
+    "Category": "Vegas / Travel",
+    "Activity": "Las Vegas (LAS) → Hurricane / Washington",
+    "Track": "Vegas / Travel",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Drive/shuttle from Las Vegas to Hurricane or Washington"
+  },
+  {
+    "Day": "Saturday May 1",
+    "Category": "Vegas / Travel",
+    "Activity": "Las Vegas (LAS) → Springdale / Zion",
+    "Track": "Vegas / Travel",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Drive/shuttle from Las Vegas to Springdale / Zion"
+  },
+  {
+    "Day": "Saturday May 1",
+    "Category": "Vegas / Travel",
+    "Activity": "Fly into St. George (SGU) → St. George / Entrada",
+    "Track": "Vegas / Travel",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Local arrival and hotel/rental check-in"
+  },
+  {
+    "Day": "Sunday May 2",
+    "Category": "Vegas / Travel",
+    "Activity": "Las Vegas stay + entertainment day",
+    "Track": "Vegas / Travel",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Stay in Las Vegas before heading to Utah"
+  },
+  {
+    "Day": "Sunday May 2",
+    "Category": "Vegas / Travel",
+    "Activity": "Las Vegas (LAS) → St. George",
+    "Track": "Vegas / Travel",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Drive/shuttle from Las Vegas to St. George"
+  },
+  {
+    "Day": "Sunday May 2",
+    "Category": "Vegas / Travel",
+    "Activity": "Las Vegas (LAS) → Hurricane / Washington",
+    "Track": "Vegas / Travel",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Drive/shuttle from Las Vegas to Hurricane or Washington"
+  },
+  {
+    "Day": "Sunday May 2",
+    "Category": "Vegas / Travel",
+    "Activity": "Las Vegas (LAS) → Springdale / Zion",
+    "Track": "Vegas / Travel",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Drive/shuttle from Las Vegas to Springdale / Zion"
+  },
+  {
+    "Day": "Sunday May 2",
+    "Category": "Vegas / Travel",
+    "Activity": "Fly into St. George (SGU) → St. George / Entrada",
+    "Track": "Vegas / Travel",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Local arrival and hotel/rental check-in"
+  },
+  {
+    "Day": "Monday May 3",
+    "Category": "Vegas / Travel",
+    "Activity": "Las Vegas stay + entertainment day",
+    "Track": "Vegas / Travel",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Stay in Las Vegas before heading to Utah"
+  },
+  {
+    "Day": "Monday May 3",
+    "Category": "Vegas / Travel",
+    "Activity": "Las Vegas (LAS) → St. George",
+    "Track": "Vegas / Travel",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Drive/shuttle from Las Vegas to St. George"
+  },
+  {
+    "Day": "Monday May 3",
+    "Category": "Vegas / Travel",
+    "Activity": "Las Vegas (LAS) → Hurricane / Washington",
+    "Track": "Vegas / Travel",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Drive/shuttle from Las Vegas to Hurricane or Washington"
+  },
+  {
+    "Day": "Monday May 3",
+    "Category": "Vegas / Travel",
+    "Activity": "Las Vegas (LAS) → Springdale / Zion",
+    "Track": "Vegas / Travel",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Drive/shuttle from Las Vegas to Springdale / Zion"
+  },
+  {
+    "Day": "Monday May 3",
+    "Category": "Vegas / Travel",
+    "Activity": "Fly into St. George (SGU) → St. George / Entrada",
+    "Track": "Vegas / Travel",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Local arrival and hotel/rental check-in"
+  },
+  {
+    "Day": "Tuesday May 4",
+    "Category": "Vegas / Travel",
+    "Activity": "Las Vegas stay + entertainment day",
+    "Track": "Vegas / Travel",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Stay in Las Vegas before heading to Utah"
+  },
+  {
+    "Day": "Tuesday May 4",
+    "Category": "Vegas / Travel",
+    "Activity": "Las Vegas (LAS) → St. George",
+    "Track": "Vegas / Travel",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Drive/shuttle from Las Vegas to St. George"
+  },
+  {
+    "Day": "Tuesday May 4",
+    "Category": "Vegas / Travel",
+    "Activity": "Las Vegas (LAS) → Hurricane / Washington",
+    "Track": "Vegas / Travel",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Drive/shuttle from Las Vegas to Hurricane or Washington"
+  },
+  {
+    "Day": "Tuesday May 4",
+    "Category": "Vegas / Travel",
+    "Activity": "Las Vegas (LAS) → Springdale / Zion",
+    "Track": "Vegas / Travel",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Drive/shuttle from Las Vegas to Springdale / Zion"
+  },
+  {
+    "Day": "Tuesday May 4",
+    "Category": "Vegas / Travel",
+    "Activity": "Fly into St. George (SGU) → St. George / Entrada",
+    "Track": "Vegas / Travel",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Local arrival and hotel/rental check-in"
+  },
+  {
+    "Day": "Wednesday May 5",
+    "Category": "Vegas / Travel",
+    "Activity": "Las Vegas stay + entertainment day",
+    "Track": "Vegas / Travel",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Stay in Las Vegas before heading to Utah"
+  },
+  {
+    "Day": "Wednesday May 5",
+    "Category": "Vegas / Travel",
+    "Activity": "Las Vegas (LAS) → St. George",
+    "Track": "Vegas / Travel",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Drive/shuttle from Las Vegas to St. George"
+  },
+  {
+    "Day": "Wednesday May 5",
+    "Category": "Vegas / Travel",
+    "Activity": "Las Vegas (LAS) → Hurricane / Washington",
+    "Track": "Vegas / Travel",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Drive/shuttle from Las Vegas to Hurricane or Washington"
+  },
+  {
+    "Day": "Wednesday May 5",
+    "Category": "Vegas / Travel",
+    "Activity": "Las Vegas (LAS) → Springdale / Zion",
+    "Track": "Vegas / Travel",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Drive/shuttle from Las Vegas to Springdale / Zion"
+  },
+  {
+    "Day": "Wednesday May 5",
+    "Category": "Vegas / Travel",
+    "Activity": "Fly into St. George (SGU) → St. George / Entrada",
+    "Track": "Vegas / Travel",
+    "Effort": "Easy",
+    "Approx Time": "Flexible",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Local arrival and hotel/rental check-in"
+  },
+  {
+    "Day": "Tuesday May 4",
+    "Category": "Bridal Party",
+    "Activity": "Wedding Party Wine Tasting — details coming soon",
+    "Track": "Bridal Party",
+    "Effort": "Easy",
+    "Approx Time": "2–3 hrs",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Private wedding-party option; venue/time TBD.",
+    "restricted": "weddingParty"
+  },
+  {
+    "Day": "Tuesday May 4",
+    "Category": "Bridal Party",
+    "Activity": "Bridal Party Celebration — details coming soon",
+    "Track": "Bridal Party",
+    "Effort": "Easy",
+    "Approx Time": "TBD",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Private wedding-party option.",
+    "restricted": "weddingParty"
+  },
+  {
+    "Day": "Wednesday May 5",
+    "Category": "Bridal Party",
+    "Activity": "Wedding Party Wine Tasting — details coming soon",
+    "Track": "Bridal Party",
+    "Effort": "Easy",
+    "Approx Time": "2–3 hrs",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Private wedding-party option; venue/time TBD.",
+    "restricted": "weddingParty"
+  },
+  {
+    "Day": "Wednesday May 5",
+    "Category": "Bridal Party",
+    "Activity": "Bridal Party Celebration — details coming soon",
+    "Track": "Bridal Party",
+    "Effort": "Easy",
+    "Approx Time": "TBD",
+    "Needs Pre-Book?": "Yes",
+    "Notes / Source Basis": "Private wedding-party option.",
+    "restricted": "weddingParty"
+  }
+]

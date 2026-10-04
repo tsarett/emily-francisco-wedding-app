@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#7A3E2D">
+<title>Emily & Francisco — Zion Wedding</title>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="headrow">
+    <div>
+      <h1 id="apptitle">Emily & Francisco — Zion Wedding</h1>
+      <p id="subtitle">April 30–May 10, 2027 · Greater Zion, Utah</p>
+    </div>
+    <button id="langBtn" class="langbtn" onclick="toggleLanguage()">ES</button>
+  </div>
+</header>
+
+<main>
+<section id="gate" class="card">
+  <h2 data-i18n="welcome">Welcome to Zion ❤️</h2>
+  <p data-i18n="enterCode">Enter the wedding code from your invitation.</p>
+  <input id="code" autocomplete="one-time-code" placeholder="Wedding code">
+  <button class="action" onclick="unlock()" data-i18n="enter">Enter</button>
+</section>
+
+<section id="app" class="hidden">
+  <div id="home" class="page">
+    <div class="card hero">
+      <h2 data-i18n="weekendTitle">Our Wedding Week in Greater Zion</h2>
+      <p data-i18n="weekendIntro">Make a week of it — explore activities, lodging and celebrations from St. George and Snow Canyon to Springdale and Zion.</p>
+      <button id="installBtn" class="action ghost hidden" data-i18n="install">Add App to Phone</button>
+    </div>
+
+    <div class="grid">
+      <button class="bigbtn primary" onclick="showPage('signup')"><span>🥾</span><b data-i18n="chooseActivities">Choose Activities</b></button>
+      <button class="bigbtn secondary" onclick="showPage('mine')"><span>📅</span><b data-i18n="myItinerary">My Itinerary</b></button>
+      <button class="bigbtn explorebtn" onclick="showPage('explore')"><span>🧭</span><b>Explore Southern Utah</b><small>Activities · lodging · food · entertainment</small></button>
+      <button class="bigbtn bridalbtn" onclick="showPage('bridal')"><span>💍</span><b>Bridal Festivities</b><small>Ideas & details coming soon</small></button>
+      <button class="bigbtn" onclick="showPage('familySchedules')"><span>🗓️</span><b>Family Schedules / Horarios</b><small>Sarett · Ricci · Emily & Francisco</small></button>
+      <button class="bigbtn" onclick="showPage('deals')"><span>🏷️</span><b>Deals & Coupons / Descuentos</b><small>Hotels · golf · activities · entertainment</small></button>
+      <button class="bigbtn" onclick="showPage('popularity')"><span>🔥</span><b>Popular Choices / Opciones Populares</b><small>See what guests are choosing</small></button>
+      <button class="bigbtn" onclick="showPage('mapPage')"><span>📍</span><b data-i18n="weekendMap">Weekend Map</b></button>
+      <button class="bigbtn" onclick="showPage('info')"><span>❤️</span><b data-i18n="weddingInfo">Wedding Info</b></button>
+    </div>
+
+    <div class="card">
+      <h3 data-i18n="quickNote">Quick note</h3>
+      <p class="small" data-i18n="quickNoteText">Some Zion activities depend on permits, trail conditions, river flow, weather, and final group transportation. Your selection tells Emily & Francisco what you would like to do; final confirmations will follow.</p>
+    </div>
+  </div>
+
+  <div id="signup" class="page hidden">
+    <div class="card">
+      <h2 data-i18n="chooseActivities">Choose Activities</h2>
+
+      <label data-i18n="findName">Find your name</label>
+      <input id="guestSearch" placeholder="Start typing your name…" oninput="filterGuests()">
+      <div id="guestMatches" class="guest-matches hidden"></div>
+
+      <select id="guestSelect" class="hidden"><option value="">Choose your name…</option></select>
+      <div id="partyHint" class="small"></div>
+      <div class="notice activity-help"><b>Plan your days:</b> choose a category first, then the Things to Do menu will show matching options for that date.</div>
+      <div id="activityForm"></div>
+
+      <label data-i18n="busSeat">Bus seat needed?</label>
+      <select id="bus">
+        <option value="Maybe">Maybe</option>
+        <option value="Yes">Yes</option>
+        <option value="No">No</option>
+      </select>
+
+      <label data-i18n="notes">Dietary / accessibility notes</label>
+      <textarea id="notes" rows="3" placeholder="Anything we should know?"></textarea>
+
+      <button class="action" onclick="saveSignup()" data-i18n="saveChoices">Save My Choices</button>
+      <div id="saveMsg"></div>
+    </div>
+  </div>
+
+  <div id="mine" class="page hidden">
+    <div class="card">
+      <h2 data-i18n="myItinerary">My Itinerary</h2>
+      <div id="myItinerary"><p class="small" data-i18n="saveFirst">Choose your name and save your activities first.</p></div>
+      <button class="action ghost" onclick="showPage('signup')" data-i18n="editChoices">Edit My Choices</button>
+    </div>
+  </div>
+
+  <div id="explore" class="page hidden">
+    <div class="card hero">
+      <h2>Explore & Stay in Greater Zion</h2>
+      <p>Arriving as early as Friday, April 30? Make a week of it. Browse activities, food, hotels and vacation-rental areas from St. George and Snow Canyon to Springdale and Zion.</p>
+      <div class="notice">These are ideas, not reservations. Weather, permits, seasonal access and group plans can change.</div>
+    </div>
+    <div class="card lodging-guide"><h3>🏡 Where to Stay</h3><p class="small">Choose the area that fits your trip — near the wedding, close to Zion, or a larger vacation home for family and friends.</p><div class="idea-row"><span>💍 Entrada / Snow Canyon</span><span>🏙️ St. George</span><span>🏡 Desert Color</span><span>⛳ The Ledges</span><span>🌵 Hurricane / Washington</span><span>🏞️ Springdale / Zion</span></div></div>
+    <div id="exploreFilters" class="mapfilters"></div>
+    <div id="exploreCards" class="experience-grid"></div>
+  </div>
+
+  <div id="bridal" class="page hidden">
+    <div class="card hero bridal-hero">
+      <div class="eyebrow">CELEBRATE WITH EMILY</div>
+      <h2>Bridal Festivities 💍</h2>
+      <p>A few celebrations are taking shape before the big day. Save the excitement — dates, locations and invitations will be added as plans are confirmed.</p>
+      <div class="notice">Coming soon · Nothing on this page is a confirmed invitation or reservation yet.</div>
+    </div>
+
+    <div class="festivity-grid">
+      <article class="festivity-card featured">
+        <div class="festivity-icon">🪩</div><div class="status-pill">COMING SOON</div>
+        <h3>Emily's Bachelorette Celebration</h3>
+        <p class="festivity-tagline">One unforgettable celebration before “I do.”</p>
+        <div class="idea-row"><span>Desert Disco</span><span>Boots & Bubbly</span><span>Red Rocks & Rosé</span></div>
+        <div class="detail-list"><div><b>📅 Date</b><span>To be announced</span></div><div><b>📍 Destination</b><span>To be announced</span></div><div><b>👗 What to wear</b><span>Theme reveal coming soon</span></div></div>
+        <p class="small">Possible plan: spa or pool afternoon → sunset cocktails → dinner → music & dancing.</p>
+        <button class="coming-btn" disabled>I'm In! · Opens when invitations go out</button>
+      </article>
+
+      <article class="festivity-card">
+        <div class="festivity-icon">🥂</div><div class="status-pill">COMING SOON</div>
+        <h3>Welcome Party / Fiesta de Bienvenida</h3>
+        <p class="festivity-tagline">Kick off the wedding weekend together. / Comencemos juntos la semana de la boda.</p><div class="vendor-highlight"><b>🌮 Angelica’s Mexican Grill</b><span>Planned catering idea · 101 E St. George Blvd · 435-628-4399</span><a target="_blank" rel="noopener" href="https://www.angelicasmexicangrill.com/">Menu & contact / Menú y contacto</a></div>
+        <div class="idea-row"><span>Sunset Cocktails</span><span>Desert Patio</span><span>Southwestern Dinner</span></div>
+        <div class="detail-list"><div><b>📅 Date & time</b><span>To be announced</span></div><div><b>📍 Location</b><span>Entrada / Snow Canyon area under consideration</span></div><div><b>👕 Attire</b><span>To be announced</span></div></div>
+        <p class="small">Ideas include sunset drinks with the red rocks as the backdrop, a relaxed outdoor reception, or a casual group dinner.</p>
+      </article>
+
+      <article class="festivity-card">
+        <div class="festivity-icon">🌸</div><div class="status-pill">COMING SOON</div>
+        <h3>Bridal Shower</h3>
+        <p class="festivity-tagline">A beautiful afternoon celebrating the bride-to-be.</p>
+        <div class="idea-row"><span>Desert Bloom</span><span>Champagne & Wildflowers</span><span>Brunch Before the Veil</span></div>
+        <div class="detail-list"><div><b>📅 Date & time</b><span>To be announced</span></div><div><b>📍 Location</b><span>To be announced</span></div><div><b>💌 Hosted by</b><span>To be announced</span></div></div>
+      </article>
+
+      <article class="festivity-card gifts-card">
+        <div class="festivity-icon">🎁</div><div class="status-pill">COMING SOON</div>
+        <h3>Gifts & Registry</h3>
+        <p class="festivity-tagline">Your presence in Utah is already a gift to us.</p>
+        <p>Registry and gift details will appear here once Emily & Fransisco make their selections.</p>
+        <div class="registry-buttons"><button disabled>Wedding Registry</button><button disabled>Honeymoon Fund</button><button disabled>Bridal Shower Registry</button><button disabled>Send a Gift</button></div>
+        <p class="small">Buttons will activate only when the couple provides the official links.</p>
+      </article>
+    </div>
+
+    <div class="card inspiration-card">
+      <h3>✨ Celebration Inspiration</h3>
+      <p>Ideas we're considering — not confirmed plans.</p>
+      <div class="inspiration-list"><span>🍷 Wedding Party Wine Tasting / Cata de vinos — private, details coming soon</span><span>Pool & spa afternoon</span><span>Private dinner</span><span>Desert photo moment</span><span>Live music</span><span>Wine or mocktail tasting</span><span>Sunset gathering</span></div>
+    </div>
+  </div>
+
+  <div id="deals" class="page hidden"><div class="card hero"><h2>Deals, Discounts & Coupons / Descuentos y Cupones</h2><p>Wedding-week offers, group codes and vendor specials will be posted here as they are confirmed. Show the offer on your phone or follow the booking link.</p><div class="notice">No discount is implied until a code or offer is posted by the wedding team.</div></div><div id="dealCards" class="experience-grid"><article class="experience-card"><h3>🏨 Lodging group rates / Tarifas de grupo</h3><p>Coming soon — The Advenire, Inn on the Cliff, Entrada-area stays, Desert Color, The Ledges and Zion/Springdale options.</p></article><article class="experience-card"><h3>⛳ Golf / Golf</h3><p>Group tee-time and stay-and-play offers will appear here when confirmed.</p></article><article class="experience-card"><h3>🎟️ Activities / Actividades</h3><p>Jeep, eBike, hot springs, entertainment and group-tour offers will be posted here.</p></article></div></div>
+
+  <div id="popularity" class="page hidden"><div class="card hero"><h2>What Everyone Is Choosing / Lo que Todos Están Eligiendo</h2><p>See which optional activities are getting the most interest. Counts become shared live totals once the Google Sheet connection is turned on.</p><div id="popularityList" class="popularity-list"></div></div></div>
+
+  <div id="familySchedules" class="page hidden"><div class="card hero"><h2>Family & Couple Schedules / Horarios de las Familias y la Pareja</h2><p>Public coordination schedule for guests. These are planning placeholders until Emily & Francisco approve final times.</p></div><div class="festivity-grid"><article class="festivity-card"><h3>💍 Emily & Francisco</h3><p>Official couple schedule / Horario oficial de la pareja</p><div class="notice">Coming soon / Próximamente</div></article><article class="festivity-card"><h3>❤️ Sarett Family</h3><p>Family schedule / Horario de la familia Sarett</p><div class="notice">Coming soon / Próximamente</div></article><article class="festivity-card"><h3>❤️ Ricci Family</h3><p>Family schedule / Horario de la familia Ricci</p><div class="notice">Coming soon / Próximamente</div></article></div></div>
+
+  <div id="mapPage" class="page hidden">
+    <div class="card">
+      <h2 data-i18n="weekendMap">Weekend Map</h2>
+      <div class="mapfilters" id="mapFilters"></div>
+      <div id="map" class="overview-map" aria-label="Greater Zion live map">
+        <iframe id="realMapFrame" class="real-map-frame" title="Greater Zion live map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Greater%20Zion%20Utah&output=embed"></iframe>
+        <div class="map-key"><b>Live area map</b><span>Choose a category above to focus the map and the location list. Use the Google Maps / Apple Maps buttons below for directions.</span></div>
+      </div>
+      <div id="placeList"></div>
+    </div>
+  </div>
+
+  <div id="info" class="page hidden">
+    <div class="card">
+      <h2 data-i18n="weddingWeekend">Wedding Week & Extended Stay</h2>
+      <div class="timeline">
+        <div><strong>Friday, April 30 – Sunday, May 2</strong><span>Early arrivals · Las Vegas gateway · St. George, Snow Canyon and Zion vacation time.</span></div>
+        <div><strong>Monday, May 3 – Wednesday, May 5</strong><span>Pre-wedding adventures, golf, hiking, dining and celebrations as plans are confirmed.</span></div>
+        <div><strong data-i18n="thu">Thursday, May 6</strong><span data-i18n="thuText">Wedding ceremony + reception.</span></div>
+        <div><strong data-i18n="fri">Friday</strong><span data-i18n="friText">Golf or Snow Canyon / relaxed Springdale options.</span></div>
+        <div><strong data-i18n="sat">Saturday</strong><span data-i18n="satText">Main Zion day with adventure, explorer, scenic and e-bike tracks.</span></div>
+        <div><strong data-i18n="sun">Sunday</strong><span data-i18n="sunText">Kolob, East Canyon, Kanarra Falls, or recovery / departure options.</span></div>
+        <div><strong data-i18n="mon">Monday</strong><span data-i18n="monText">Optional brunch and departures.</span></div>
+      </div>
+      <div class="venuebox"><strong>💍 Entrada at Snow Canyon Country Club</strong><div>2537 West Entrada Trail, St. George, UT 84770</div><div class="small">Confirmed ceremony + reception venue · Outside music ends by 10:00 PM. Golf access/tee times remain to be confirmed separately.</div><div class="links"><a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=2537%20West%20Entrada%20Trail%2C%20St.%20George%2C%20UT%2084770">Directions</a><a target="_blank" rel="noopener" href="https://www.golfentrada.com/special-events/weddings">Venue Info</a></div></div><div class="notice">Still to confirm: golf course/tee times, group shuttle times, welcome-party details, bridal festivities, and permit-dependent activities.</div><div class="notice"><b>Extended trip window:</b> Guests may arrive beginning Friday, April 30 and stay through Monday, May 10. Las Vegas is a common gateway for guests turning the wedding into a Southern Utah vacation.</div>
+      <p class="small" data-i18n="npsNote">For trail and shuttle conditions, always follow current National Park Service guidance.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<nav id="nav" class="nav hidden">
+<button onclick="showPage('home')"><span>🏠</span><em data-i18n="home">Home</em></button>
+<button onclick="showPage('signup')"><span>✅</span><em data-i18n="signup">Signup</em></button>
+<button onclick="showPage('mine')"><span>📅</span><em data-i18n="mine">Mine</em></button>
+<button onclick="showPage('mapPage')"><span>📍</span><em data-i18n="map">Map</em></button>
+</nav>
+
+<script src="config.js"></script>
+<script src="data/fallback-data.js"></script>
+<script src="app.js"></script>
+</body></html>
