@@ -37,6 +37,7 @@
     </div>
 
     <div class="grid">
+      <a class="bigbtn explorebtn external-guide-button" href="https://areaguide.redsandsvacations.com/" target="_blank" rel="noopener noreferrer"><span>🗺️</span><b>Red Sands Area Guide</b><small>Interactive map · places to stay · dining & adventures ↗</small></a>
       <button class="bigbtn primary" onclick="showPage('signup')"><span>🥾</span><b data-i18n="chooseActivities">Choose Activities</b></button>
       <button class="bigbtn secondary" onclick="showPage('mine')"><span>📅</span><b data-i18n="myItinerary">My Itinerary</b></button>
       <button class="bigbtn explorebtn" onclick="showPage('explore')"><span>🧭</span><b>Explore Southern Utah</b><small>Activities · lodging · food · entertainment</small></button>
@@ -95,6 +96,12 @@
       <h2>Explore & Stay in Greater Zion</h2>
       <p>Arriving as early as Friday, April 30? Make a week of it. Browse activities, food, hotels and vacation-rental areas from St. George and Snow Canyon to Springdale and Zion.</p>
       <div class="notice">These are ideas, not reservations. Weather, permits, seasonal access and group plans can change.</div>
+    </div>
+    <div class="card redsands-guide">
+      <h3>🗺️ Red Sands Interactive Area Guide</h3>
+      <p>Explore Southern Utah with the Red Sands map. Browse places to stay, restaurants, hikes and local experiences.</p>
+      <div class="experience-links"><a href="https://areaguide.redsandsvacations.com/" target="_blank" rel="noopener noreferrer">Open Interactive Guide ↗</a></div>
+      <p class="small">For lodging, choose Stay in the guide. Opens in a new tab so you can return to your wedding plans. Reservations are made with the provider.</p>
     </div>
     <div class="card lodging-guide"><h3>🏡 Where to Stay</h3><p class="small">Choose the area that fits your trip — near the wedding, close to Zion, or a larger vacation home for family and friends.</p><div class="idea-row"><span>💍 Entrada / Snow Canyon</span><span>🏙️ St. George</span><span>🏡 Desert Color</span><span>⛳ The Ledges</span><span>🌵 Hurricane / Washington</span><span>🏞️ Springdale / Zion</span></div></div>
     <div id="exploreFilters" class="mapfilters"></div>
@@ -163,6 +170,7 @@
   <div id="mapPage" class="page hidden">
     <div class="card">
       <h2 data-i18n="weekendMap">Weekend Map</h2>
+      <div class="links"><a href="https://areaguide.redsandsvacations.com/" target="_blank" rel="noopener noreferrer">🗺️ Open Red Sands Interactive Guide ↗</a></div>
       <div class="mapfilters" id="mapFilters"></div>
       <div id="map" class="overview-map" aria-label="Greater Zion live map">
         <iframe id="realMapFrame" class="real-map-frame" title="Greater Zion live map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Greater%20Zion%20Utah&output=embed"></iframe>

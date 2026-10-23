@@ -80,3 +80,6 @@ button.ghost{background:#eee5d7;color:var(--ink)}
 
 /* V3.9 planning modules */
 .vendor-highlight{display:flex;flex-direction:column;gap:5px;padding:12px;margin:10px 0;border-radius:12px;background:#fff7e8;border:1px solid #ead8b8}.vendor-highlight a{font-weight:800}.choice-slot{padding:10px 0;border-top:1px dashed #ddd}.choice-slot:first-of-type{border-top:0}.choice-slot-title{font-size:.8rem;font-weight:800;color:#7b4937;margin:4px 0}.private-note{font-size:.78rem;color:#7b4937;background:#fff4ef;padding:8px;border-radius:9px}.popularity-row{display:grid;grid-template-columns:1fr auto;gap:12px;padding:10px 0;border-bottom:1px solid #eee}.popularity-count{font-weight:900;background:#f2e8dd;border-radius:999px;padding:4px 10px}.contactline{font-size:.82rem;margin-top:8px;line-height:1.5}.contactline a{font-weight:800}
+
+/* Red Sands guide links */
+.external-guide-button{display:block;text-decoration:none}.external-guide-button:focus-visible{outline:3px solid var(--rust);outline-offset:4px}.redsands-guide{border:2px solid #caa987}
