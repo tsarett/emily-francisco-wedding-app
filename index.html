@@ -41,7 +41,7 @@
       <button class="bigbtn secondary" onclick="showPage('mine')"><span>📅</span><b data-i18n="myItinerary">My Itinerary</b></button>
       <a class="bigbtn explorebtn external-guide-button" href="https://areaguide.redsandsvacations.com/" target="_blank" rel="noopener noreferrer"><span>🗺️</span><b>Red Sands Area Guide</b><small>Interactive map · places to stay · dining & adventures ↗</small></a>
       <button class="bigbtn bridalbtn" onclick="showPage('bridal')"><span>💍</span><b>Bridal Festivities</b><small>Ideas & details coming soon</small></button>
-      <button class="bigbtn" onclick="showPage('familySchedules')"><span>🗓️</span><b>Family Schedules / Horarios</b><small>Sarett · Ricci · Emily & Francisco</small></button>
+      <button class="bigbtn" onclick="showPage('familySchedules')"><span>🗓️</span><b>Family &amp; Couple Schedules / Horarios</b><small>Sarett · Ricci · Emily & Francisco</small></button>
       <button class="bigbtn" onclick="showPage('popularity')"><span>🔥</span><b>Popular Choices / Opciones Populares</b><small>See what guests are choosing</small></button>
       <button class="bigbtn" onclick="showPage('mapPage')"><span>📍</span><b data-i18n="weekendMap">Weekend Map</b></button>
       <button class="bigbtn" onclick="showPage('info')"><span>❤️</span><b data-i18n="weddingInfo">Wedding Info</b></button>
@@ -173,7 +173,43 @@
 
   <div id="popularity" class="page hidden"><div class="card hero"><h2>What Everyone Is Choosing / Lo que Todos Están Eligiendo</h2><p>See which optional activities are getting the most interest. Counts become shared live totals once the Google Sheet connection is turned on.</p><div id="popularityList" class="popularity-list"></div></div></div>
 
-  <div id="familySchedules" class="page hidden"><div class="card hero"><h2>Family & Couple Schedules / Horarios de las Familias y la Pareja</h2><p>Public coordination schedule for guests. These are planning placeholders until Emily & Francisco approve final times.</p></div><div class="festivity-grid"><article class="festivity-card"><h3>💍 Emily & Francisco</h3><p>Official couple schedule / Horario oficial de la pareja</p><div class="notice">Coming soon / Próximamente</div></article><article class="festivity-card"><h3>❤️ Sarett Family</h3><p>Family schedule / Horario de la familia Sarett</p><div class="notice">Coming soon / Próximamente</div></article><article class="festivity-card"><h3>❤️ Ricci Family</h3><p>Family schedule / Horario de la familia Ricci</p><div class="notice">Coming soon / Próximamente</div></article></div></div>
+  <div id="familySchedules" class="page hidden">
+    <div class="card hero">
+      <h2>Family &amp; Couple Schedules / <span lang="es">Horarios de las Familias y la Pareja</span></h2>
+      <p>Public coordination schedule for guests. Final times will be added when Emily &amp; Francisco approve them.</p>
+      <p lang="es">Horario público para coordinar con los invitados. Los horarios definitivos se añadirán cuando Emily y Francisco los aprueben.</p>
+    </div>
+    <article class="card festivity-card">
+      <h3>💍 Emily &amp; Francisco</h3>
+      <p>Official couple schedule / <span lang="es">Horario oficial de la pareja</span></p>
+      <div class="timeline">
+        <div>
+          <strong><time datetime="2027-05-05">Wednesday, May 5</time> / <span lang="es">Miércoles 5 de mayo</span></strong>
+          <span>Cinco de Mayo Welcome Party / <span lang="es">Fiesta de Bienvenida del Cinco de Mayo</span></span>
+          <span>The Mathis · 5:30–8:30 p.m. (Utah time / <span lang="es">hora de Utah</span>)</span>
+        </div>
+        <div>
+          <strong><time datetime="2027-05-06">Thursday, May 6</time> / <span lang="es">Jueves 6 de mayo</span></strong>
+          <span>Wedding ceremony and reception / <span lang="es">Ceremonia y recepción</span></span>
+          <span>Entrada at Snow Canyon Country Club</span>
+          <span>Time to be announced / <span lang="es">Hora por anunciar</span></span>
+        </div>
+      </div>
+      <p class="small">More details coming soon / <span lang="es">Más detalles próximamente</span></p>
+    </article>
+    <div class="festivity-grid">
+      <article class="festivity-card">
+        <h3>❤️ Sarett Family</h3>
+        <p>Family schedule / <span lang="es">Horario de la familia Sarett</span></p>
+        <div class="notice">Coming soon / <span lang="es">Próximamente</span></div>
+      </article>
+      <article class="festivity-card">
+        <h3>❤️ Ricci Family</h3>
+        <p>Family schedule / <span lang="es">Horario de la familia Ricci</span></p>
+        <div class="notice">Coming soon / <span lang="es">Próximamente</span></div>
+      </article>
+    </div>
+  </div>
 
   <div id="mapPage" class="page hidden">
     <div class="card">
