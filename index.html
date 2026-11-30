@@ -63,9 +63,21 @@
 
       <select id="guestSelect" class="hidden"><option value="">Choose your name…</option></select>
       <div id="partyHint" class="small"></div>
-      <div class="notice activity-help"><b>Plan your days:</b> choose a category first, then the Things to Do menu will show matching options for that date.</div>
-      <div id="activityForm"></div>
-
+      <div id="travelDates" class="hidden">
+        <label for="arrivalDay" data-i18n="arrivalDay"></label>
+        <select id="arrivalDay"></select>
+        <label for="departureDay" data-i18n="departureDay"></label>
+        <select id="departureDay"></select>
+        <button type="button" class="action" onclick="startActivityDays()" data-i18n="planDays"></button>
+      </div>
+      <p id="travelStatus" role="status"></p>
+      <div id="activityForm" class="hidden"></div>
+      <div id="activityReview" class="hidden"></div>
+      <div id="activitySteps" class="hidden">
+        <button type="button" class="action ghost" onclick="moveActivityDay(-1)" data-i18n="previousDay"></button>
+        <button type="button" class="action" id="nextActivityDay" onclick="moveActivityDay(1)"></button>
+      </div>
+      <div id="finishSignup" class="hidden">
       <label data-i18n="busSeat">Bus seat needed?</label>
       <select id="bus">
         <option value="Maybe">Maybe</option>
@@ -77,7 +89,8 @@
       <textarea id="notes" rows="3" placeholder="Anything we should know?"></textarea>
 
       <button class="action" onclick="saveSignup()" data-i18n="saveChoices">Save My Choices</button>
-      <div id="saveMsg"></div>
+      </div>
+      <div id="saveMsg" role="status"></div>
     </div>
   </div>
 
