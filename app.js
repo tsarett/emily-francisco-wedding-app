@@ -39,6 +39,76 @@ const i18n={
 document.getElementById("apptitle").textContent=cfg.title;
 document.getElementById("subtitle").textContent=cfg.subtitle;
 
+Object.assign(i18n.en,{
+ arrivalDay:"Arrival day",departureDay:"Departure day",planDays:"Plan my activities",
+ previousDay:"Back",nextDay:"Next day",reviewDays:"Review choices",
+ travelError:"Select an arrival day and a departure day on or after arrival.",
+ noActivityPlanned:"No activities selected"
+});
+Object.assign(i18n.es,{
+ arrivalDay:"Día de llegada",departureDay:"Día de salida",planDays:"Planear mis actividades",
+ previousDay:"Atrás",nextDay:"Siguiente día",reviewDays:"Revisar opciones",
+ travelError:"Elige un día de llegada y un día de salida igual o posterior.",
+ noActivityPlanned:"Sin actividades seleccionadas"
+});
+let tripDays=[],tripStep=-1;
+function resetTrip(){
+ tripDays=[];
+ tripStep=-1;
+ const saved=selectedGuest&&JSON.parse(localStorage.getItem(storageKey(selectedGuest.id))||"null");
+ const days=Object.keys(byDay());
+ for(const [id,day] of [["arrivalDay",saved?.arrivalDay],["departureDay",saved?.departureDay]]){
+  const select=document.getElementById(id);
+  select.replaceChildren(new Option("—",""),...days.map(date=>new Option(date,date)));
+  select.value=days.includes(day)?day:"";
+ }
+ document.getElementById("travelStatus").textContent="";
+ document.getElementById("saveMsg").textContent="";
+ document.getElementById("bus").value=saved?.bus||"Maybe";
+ document.getElementById("notes").value=saved?.notes||"";
+ renderTripStep();
+}
+function startActivityDays(){
+ if(!selectedGuest)return;
+ const days=Object.keys(byDay());
+ const arrival=days.indexOf(document.getElementById("arrivalDay").value);
+ const departure=days.indexOf(document.getElementById("departureDay").value);
+ document.getElementById("travelStatus").textContent=arrival<0||departure<arrival?t("travelError"):"";
+ if(arrival<0||departure<arrival)return;
+ tripDays=days.slice(arrival,departure+1);
+ tripStep=0;
+ renderTripStep();
+}
+function moveActivityDay(direction){
+ tripStep=Math.min(tripDays.length,Math.max(-1,tripStep+direction));
+ renderTripStep();
+}
+function renderTripStep(){
+ const planning=tripStep>=0;
+ const reviewing=planning&&tripStep===tripDays.length;
+ document.getElementById("travelDates").classList.toggle("hidden",!selectedGuest||planning);
+ document.getElementById("activityForm").classList.toggle("hidden",!planning||reviewing);
+ for(const element of document.querySelectorAll("#activityForm .activity-day")){
+  element.classList.toggle("hidden",element.dataset.tripDay!==tripDays[tripStep]);
+ }
+ document.getElementById("activitySteps").classList.toggle("hidden",!planning);
+ document.getElementById("finishSignup").classList.toggle("hidden",!reviewing);
+ document.getElementById("nextActivityDay").classList.toggle("hidden",reviewing);
+ document.getElementById("nextActivityDay").textContent=t(tripStep===tripDays.length-1?"reviewDays":"nextDay");
+ const review=document.getElementById("activityReview");
+ review.classList.toggle("hidden",!reviewing);
+ if(reviewing){
+  review.replaceChildren();
+  const choices=getPayload().choices;
+  for(const day of tripDays){
+   const row=document.createElement("p");
+   const label=document.createElement("strong");
+   label.textContent=day;
+   row.append(label,document.createTextNode(" · "+(choices[day].filter(Boolean).map(choice=>choice.activity).join(", ")||t("noActivityPlanned"))));
+   review.append(row);
+  }
+ }
+}
 function t(k){return (i18n[lang]&&i18n[lang][k])||i18n.en[k]||k}
 function applyLanguage(){
  document.documentElement.lang=lang;
@@ -46,7 +116,7 @@ function applyLanguage(){
  document.querySelectorAll("[data-i18n]").forEach(el=>{el.textContent=t(el.dataset.i18n)});
  document.getElementById("guestSearch").placeholder=lang==="en"?"Start typing your name…":"Empieza a escribir tu nombre…";
  renderGuestOptions();
- buildActivityForm();
+ renderTripStep();
  buildMapFilters();
  if(!document.getElementById("mine").classList.contains("hidden")) renderMine();
 }
@@ -82,7 +152,7 @@ function unlock(){
 function openApp(){document.getElementById("gate").classList.add("hidden");document.getElementById("app").classList.remove("hidden");document.getElementById("nav").classList.remove("hidden")}
 function showPage(id){
  document.querySelectorAll(".page").forEach(x=>x.classList.add("hidden"));document.getElementById(id).classList.remove("hidden");
- if(id==="mapPage")setTimeout(initMap,80);if(id==="mine")renderMine();if(id==="explore")buildExplore();window.scrollTo({top:0,behavior:"smooth"})
+ if(id==="mapPage")setTimeout(initMap,80);if(id==="mine")renderMine();if(id==="explore")buildExplore();if(id==="popularity")renderPopularity();window.scrollTo({top:0,behavior:"smooth"})
 }
 function renderGuestOptions(){
  const sel=document.getElementById("guestSelect");const current=sel.value;sel.innerHTML=`<option value="">${lang==="en"?"Choose your name…":"Elige tu nombre…"}</option>`;
@@ -109,7 +179,8 @@ function guestChanged(){
  const id=Number(document.getElementById("guestSelect").value);
  selectedGuest=allGuests.find(g=>g.id===id&&g.activeSignup!==false)||null;
  document.getElementById("partyHint").textContent=selectedGuest?`${t("invitation")}: ${selectedGuest.party}`:"";
- if(selectedGuest){localStorage.setItem("zionWeddingGuest",String(selectedGuest.id));buildActivityForm();loadSaved(selectedGuest.id)}
+ if(selectedGuest)localStorage.setItem("zionWeddingGuest",String(selectedGuest.id));
+ buildActivityForm();resetTrip();
 }
 function byDay(){const out={};activities.forEach(a=>{(out[a.Day]??=[]).push(a)});return out}
 function fieldKey(day){return day.replace(/[^a-z0-9]/gi,"_")}
@@ -123,20 +194,31 @@ function updateThingsForSlot(day,opts,slot){
 }
 function buildActivityForm(){
  const wrap=document.getElementById("activityForm"),days=byDay();wrap.innerHTML="";
- Object.entries(days).forEach(([day,opts])=>{const key=fieldKey(day),d=document.createElement("div");d.className="day activity-day";d.innerHTML=`<h3>${day}</h3>`;
+ Object.entries(days).forEach(([day,opts])=>{const key=fieldKey(day),d=document.createElement("div");d.className="day activity-day hidden";d.dataset.tripDay=day;d.innerHTML=`<h3>${day}</h3>`;
   for(let slot=1;slot<=3;slot++){const box=document.createElement("div");box.className="choice-slot";box.innerHTML=`<div class="choice-slot-title">${lang==="en"?`Option ${slot}`:`Opción ${slot}`}</div>`;
    const cat=document.createElement("select");cat.id=`cat_${key}_${slot}`;cat.innerHTML=`<option value="">${lang==="en"?"Choose a category…":"Elige una categoría…"}</option>`;categoriesFor(opts).forEach(c=>{const op=document.createElement("option");op.value=c;op.textContent=c;cat.appendChild(op)});
    const thing=document.createElement("select");thing.id=`day_${key}_${slot}`;thing.disabled=true;thing.innerHTML=`<option value="">${lang==="en"?"Choose a category first…":"Primero elige una categoría…"}</option>`;const info=document.createElement("div");info.id=`info_${key}_${slot}`;info.className="meta";
    cat.addEventListener("change",()=>updateThingsForSlot(day,opts,slot));thing.addEventListener("change",()=>{const c=allowedOptions(opts).find(o=>o.Activity===thing.value);info.textContent=c?`${c.Effort} · ${c["Approx Time"]} · ${lang==="en"?"Pre-book":"Reserva"}: ${c["Needs Pre-Book?"]}`:""});box.append(cat,thing,info);d.appendChild(box)}
-  if(!isWeddingParty(selectedGuest)&&selectedGuest){const n=document.createElement("div");n.className="private-note";n.textContent=lang==="en"?"Private wedding-party choices are hidden unless they apply to this guest.":"Las opciones privadas de la comitiva están ocultas salvo que correspondan a este invitado.";d.appendChild(n)}wrap.appendChild(d)});const savedGuest=localStorage.getItem("zionWeddingGuest");if(savedGuest)loadSaved(Number(savedGuest));renderPopularity()
+  if(!isWeddingParty(selectedGuest)&&selectedGuest){const n=document.createElement("div");n.className="private-note";n.textContent=lang==="en"?"Private wedding-party choices are hidden unless they apply to this guest.":"Las opciones privadas de la comitiva están ocultas salvo que correspondan a este invitado.";d.appendChild(n)}wrap.appendChild(d)});const savedGuest=localStorage.getItem("zionWeddingGuest");if(selectedGuest&&savedGuest)loadSaved(Number(savedGuest));
 }
-function getPayload(){if(!selectedGuest)return null;const choices={};Object.entries(byDay()).forEach(([day,opts])=>{const key=fieldKey(day);choices[day]=[];for(let slot=1;slot<=3;slot++){const cat=document.getElementById(`cat_${key}_${slot}`),thing=document.getElementById(`day_${key}_${slot}`);if(cat?.value||thing?.value)choices[day].push({category:cat?.value||"",activity:thing?.value||""})}});return{guestId:selectedGuest.id,guestName:selectedGuest.name,party:selectedGuest.party,choices,bus:document.getElementById("bus").value,notes:document.getElementById("notes").value.trim(),submittedAt:new Date().toISOString()}}
 function storageKey(id){return"zionSignup_"+id}
 function getPayload(){
- if(!selectedGuest)return null;const choices={};Object.entries(byDay()).forEach(([day,opts])=>{const key=fieldKey(day),cat=document.getElementById("cat_"+key),thing=document.getElementById("day_"+key);choices[day]={category:cat?cat.value:"",activity:thing?thing.value:""}});
- return{guestId:selectedGuest.id,guestName:selectedGuest.name,party:selectedGuest.party,choices,bus:document.getElementById("bus").value,notes:document.getElementById("notes").value.trim(),submittedAt:new Date().toISOString()}
+ if(!selectedGuest)return null;
+ const choices={};
+ for(const day of tripDays){
+  const key=fieldKey(day);
+  const slots=[];
+  for(let slot=1;slot<=3;slot++){
+   const category=document.getElementById(`cat_${key}_${slot}`).value;
+   const activity=document.getElementById(`day_${key}_${slot}`).value;
+   slots.push(activity?{category,activity}:null);
+  }
+  choices[day]=slots;
+ }
+ return{guestId:selectedGuest.id,guestName:selectedGuest.name,party:selectedGuest.party,arrivalDay:tripDays[0],departureDay:tripDays.at(-1),choices,bus:document.getElementById("bus").value,notes:document.getElementById("notes").value.trim(),submittedAt:new Date().toISOString()};
 }
 function saveSignup(){
+ if(!tripDays.length||tripStep!==tripDays.length)return;
  if(!selectedGuest){alert(lang==="en"?"Please choose your name first.":"Primero elige tu nombre.");return}
  const payload=getPayload();localStorage.setItem(storageKey(selectedGuest.id),JSON.stringify(payload));
  document.getElementById("saveMsg").innerHTML=`<div class="notice success">${t("savedLocal")}</div>`;
@@ -149,7 +231,30 @@ function saveSignup(){
 }
 function loadSaved(id){const raw=localStorage.getItem(storageKey(id));if(!raw)return;const p=JSON.parse(raw),days=byDay();Object.entries(p.choices||{}).forEach(([day,val])=>{const key=fieldKey(day),opts=days[day]||[],vals=Array.isArray(val)?val:[val];vals.slice(0,3).forEach((v,i)=>{const slot=i+1,activity=typeof v==="string"?v:(v?.activity||""),category=typeof v==="object"?(v?.category||""):((opts.find(o=>o.Activity===activity)||{}).Category||"");const catEl=document.getElementById(`cat_${key}_${slot}`),thingEl=document.getElementById(`day_${key}_${slot}`);if(!catEl||!thingEl)return;catEl.value=category;updateThingsForSlot(day,opts,slot);thingEl.value=activity;thingEl.dispatchEvent(new Event("change"))})});document.getElementById("bus").value=p.bus||"Maybe";document.getElementById("notes").value=p.notes||""}
 function renderMine(){const root=document.getElementById("myItinerary"),id=Number(localStorage.getItem("zionWeddingGuest")||0),g=allGuests.find(x=>x.id===id);if(!g){root.innerHTML=`<p class="small">${t("saveFirst")}</p>`;return}const raw=localStorage.getItem(storageKey(id));if(!raw){root.innerHTML=`<p><strong>${g.name}</strong></p><p class="small">${t("saveFirst")}</p>`;return}const p=JSON.parse(raw);let h=`<h3>${g.name}</h3>`;Object.entries(p.choices||{}).forEach(([day,val])=>{const vals=Array.isArray(val)?val:[val];const lines=vals.filter(Boolean).map(v=>{const activity=typeof v==="string"?v:(v.activity||"");const category=typeof v==="object"?(v.category||""):"";return `${category?`<span class="chip">${escapeHtml(category)}</span> `:""}${escapeHtml(activity||t("noSelection"))}`}).join("<br>");h+=`<div class="option"><strong>${day}</strong><div>${lines||t("noSelection")}</div></div>`});h+=`<div class="option"><strong>${t("bus")}</strong><div>${escapeHtml(p.bus||"Maybe")}</div></div>`;if(p.notes)h+=`<div class="option"><strong>${t("notes")}</strong><div>${escapeHtml(p.notes)}</div></div>`;root.innerHTML=h}
-function renderPopularity(){const root=document.getElementById("popularityList");if(!root)return;const counts={};for(const g of allGuests){try{const p=JSON.parse(localStorage.getItem(storageKey(g.id))||"null");if(!p)continue;Object.values(p.choices||{}).flatMap(v=>Array.isArray(v)?v:[v]).forEach(v=>{const a=typeof v==="string"?v:v?.activity;if(a)counts[a]=(counts[a]||0)+1})}catch(e){}}const rows=Object.entries(counts).sort((a,b)=>b[1]-a[1]);root.innerHTML=rows.length?rows.map(([a,n])=>`<div class="popularity-row"><span>${escapeHtml(a)}</span><span class="popularity-count">${n}</span></div>`).join(""):`<div class="notice">${lang==="en"?"Shared popularity counts will appear here after the Google Sheet backend is connected. This preview only counts selections saved on this device.":"Los conteos compartidos aparecerán aquí cuando se conecte Google Sheets. Esta vista previa solo cuenta selecciones guardadas en este dispositivo."}</div>`}
+async function renderPopularity(){
+ const root=document.getElementById("popularityList");
+ if(!root)return;
+ if(!cfg.backendUrl){
+  root.textContent=lang==="en"?"Shared activity totals are not available yet.":"Los totales de actividades aún no están disponibles.";
+  return;
+ }
+ root.textContent=lang==="en"?"Loading shared activity totals…":"Cargando totales de actividades…";
+ try{
+  const response=await fetch(cfg.backendUrl,{cache:"no-store"});
+  const result=await response.json();
+  if(!response.ok||!result.ok||!result.counts)throw new Error("Activity totals unavailable");
+  const publicActivities=new Set(activities.filter(activity=>!activity.restricted).map(activity=>activity.Activity));
+  const rows=Object.entries(result.counts)
+   .filter(([activity,count])=>publicActivities.has(activity)&&Number.isSafeInteger(count)&&count>0)
+   .sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]));
+  root.innerHTML=rows.map(([activity,count])=>
+   `<div class="popularity-row"><span>${escapeHtml(activity)}</span><span class="popularity-count">${count}</span></div>`
+  ).join("");
+  if(!rows.length)root.textContent=lang==="en"?"No activities have been selected yet.":"Todavía no se han elegido actividades.";
+ }catch{
+  root.textContent=lang==="en"?"Shared totals could not load. Reopen Popular Choices to try again.":"No se pudieron cargar los totales. Vuelve a abrir Opciones Populares.";
+ }
+}
 function escapeHtml(s){return String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[m]))}
 function directionsLinks(p){
  const q=encodeURIComponent(p.address||`${p.lat},${p.lng}`),ll=(p.lat!=null&&p.lng!=null)?`${p.lat},${p.lng}`:q;
